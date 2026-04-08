@@ -24,6 +24,9 @@ class SecyudLoadTextFromFile:
     FUNCTION = "execute"
     CATEGORY = CURRENT_CATEGORY
 
+    def IS_CHANGED(self, file_path):
+        return time.time()
+
     def execute(self, file_path):
         with open(file_path, "r", encoding="utf-8-sig") as f:
             content = f.read()
